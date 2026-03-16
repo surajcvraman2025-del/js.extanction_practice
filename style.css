@@ -1,0 +1,67 @@
+/* Center content horizontally and keep it toward the top */
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* keep content near the top */
+  align-items: center;        /* center horizontally */
+  gap: 1rem;
+  padding-top: 5vh;           /* move content down a bit from the top */
+}
+
+#Input_el {
+  background-color: rgba(24, 103, 29, 0.406);
+  width: 350px;
+  height: 50px;
+  padding: 10px;
+  border-color: rgb(22, 169, 34);
+  border-radius: 10px;
+  color: white; /* input text color */
+}
+
+.Input_el-1 {
+  width: 500px;   /* increase width */
+  height: 200px;  /* increase height */
+  background: rgb(14, 17, 18);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Input_buttom {
+  width: 100px;
+  height: 40px;
+  background-color: rgb(172, 195, 201);
+  color: rgb(12, 6, 6);
+  border: none;
+  cursor: pointer;
+  border-radius: 10px;
+
+};
+
+.Rander_arr {
+  width: 400px;
+  height: 200px;
+  padding: 20px;
+  background-color: rgb(51, 140, 170);
+  border: 2px solid #000;
+  border-radius: 10px;
+  margin: 10px;
+  box-sizing: border-box;
+}
+
+.ls {
+  width: 400px;
+  height: 200px;
+  padding: 50px;
+  background-color: rgb(61, 74, 79);
+  border: 2px solid #69a60dac;
+  border-radius: 10px;
+  margin: 10px;
+  box-sizing: border-box;
+  border-color: yellowgreen;
+  bo
+}
+
+
